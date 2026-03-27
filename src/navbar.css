@@ -1,0 +1,19 @@
+.nav-menus{
+    display: flex;
+    background-color: darkblue;
+    justify-content: space-around;
+    padding: 30px;
+    font-size: 30px;
+}
+
+.logoname{
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    align-self: center;
+}
+a{
+     color: white;
+     text-decoration: none;
+     align-self: center;
+}
